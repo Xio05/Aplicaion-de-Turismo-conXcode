@@ -8,6 +8,11 @@
 
 /* Begin PBXBuildFile section */
 		B5FD359D2F8861FA00B24574 /* LoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5FD35982F885F5A00B24574 /* LoginViewController.swift */; };
+		B5FD359E2F8865D700B24574 /* SplashViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5FD35962F885E6300B24574 /* SplashViewController.swift */; };
+		B5FD359F2F8865DF00B24574 /* PlacesListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5FD359C2F88608600B24574 /* PlacesListViewController.swift */; };
+		B5FD35A02F8865E900B24574 /* PlaceTableViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5FD35972F885EAB00B24574 /* PlaceTableViewController.swift */; };
+		B5FD35A12F8865F200B24574 /* Validators.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5FD35992F885F7600B24574 /* Validators.swift */; };
+		B5FD35A22F8865F700B24574 /* Places.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5FD359A2F885FE800B24574 /* Places.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -63,6 +68,7 @@
 				B5FD357B2F885DF100B24574 /* Products */,
 			);
 			sourceTree = "<group>";
+			usesTabs = 0;
 		};
 		B5FD357B2F885DF100B24574 /* Products */ = {
 			isa = PBXGroup;
@@ -181,6 +187,11 @@
 			buildActionMask = 2147483647;
 			files = (
 				B5FD359D2F8861FA00B24574 /* LoginViewController.swift in Sources */,
+				B5FD35A02F8865E900B24574 /* PlaceTableViewController.swift in Sources */,
+				B5FD35A12F8865F200B24574 /* Validators.swift in Sources */,
+				B5FD359F2F8865DF00B24574 /* PlacesListViewController.swift in Sources */,
+				B5FD359E2F8865D700B24574 /* SplashViewController.swift in Sources */,
+				B5FD35A22F8865F700B24574 /* Places.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -198,7 +209,7 @@
 				INFOPLIST_FILE = ProyectoTurismo/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIMainStoryboardFile = "";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -229,7 +240,7 @@
 				INFOPLIST_FILE = ProyectoTurismo/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIMainStoryboardFile = "";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (

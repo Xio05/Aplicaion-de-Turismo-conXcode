@@ -290,37 +290,19 @@ final class LoginViewController: UIViewController {
     do {
 
       try Validators.validateLogin(email: email, password: password)
-
       goToPlacesList()
-
     } catch let error as ValidationError {
-
       showAlert(title: "Error de validación", message: error.rawValue)
-
     } catch {
-
       showAlert(title: "Error", message: "Ocurrió un error inesperado.")
-
     }
-
   }
-
-
-
   @objc private func registerTapped() {
-
     showAlert(
-
       title: "Registro",
-
       message: "Botón Registrar presionado. En esta evaluación puede usarse para mostrar una alerta o extender la funcionalidad."
-
     )
-
   }
-
-
-
   private func goToPlacesList() {
 
     let placesVC = PlacesListViewController()
